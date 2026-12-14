@@ -9,6 +9,7 @@
   "type": "module",
   "scripts": {
     "clean": "rm -rf dist",
+    "new": "node scripts/new.ts",
     "dev": "node scripts/dev.ts",
     "build": "node scripts/build.ts",
     "preview": "vite preview --outDir dist",
