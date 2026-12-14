@@ -1,0 +1,11 @@
+node_modules
+.DS_Store
+.env
+dist
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
+.cloudflare/

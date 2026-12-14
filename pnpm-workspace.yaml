@@ -1,0 +1,12 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
+
+permissions:
+  '@slidev/cli':
+    skills: true
+
+skills:
+  dirs:
+    - .gemini/skills
