@@ -38,7 +38,7 @@ Monolith -> Modular Monolith -> Monorepo
 
 ---
 layout: image-right
-image: /assets/micro-frontend/monolith.png
+image: /images/monolith.png
 backgroundSize: contain
 ---
 
@@ -51,7 +51,7 @@ backgroundSize: contain
 
 ---
 layout: image-right
-image: /assets/micro-frontend/modular-monolith.png
+image: /images/modular-monolith.png
 backgroundSize: contain
 ---
 
@@ -64,7 +64,7 @@ backgroundSize: contain
 
 ---
 layout: image-right
-image: /assets/micro-frontend/monorepo.png
+image: /images/monorepo.png
 backgroundSize: contain
 ---
 
@@ -156,7 +156,7 @@ flowchart TB
 ---
 layout: image-right
 
-image: /assets/micro-frontend/buildtime-integration.png
+image: /images/buildtime-integration.png
 backgroundSize: contain
 
 ---
@@ -175,7 +175,7 @@ backgroundSize: contain
 ---
 layout: image-right
 
-image: /assets/micro-frontend/runtime-integration.png
+image: /images/runtime-integration.png
 backgroundSize: contain
 
 ---
@@ -355,7 +355,7 @@ layout: center
 
 ---
 layout: image
-image: /assets/micro-frontend/react-svelte.png
+image: /images/react-svelte.png
 backgroundSize: 500px
 ---
 
@@ -407,7 +407,7 @@ export default defineConfig({
 
 ---
 layout: image-right
-image: /assets/micro-frontend/react-svelte-render-tree.png
+image: /images/react-svelte-render-tree.png
 backgroundSize: 80%
 ---
 
@@ -585,7 +585,7 @@ layout: center
 
 ---
 layout: image
-image: /assets/micro-frontend/react-svelte-meme.png
+image: /images/react-svelte-meme.png
 backgroundSize: 50%
 ---
 
@@ -596,7 +596,7 @@ layout: cover
 ## 把 Solid 也縫上去 
 
 <p align="center">
-  <img src="../assets/micro-frontend/react-solid.png">
+  <img src="/images/react-solid.png">
 </p>
 
 ---

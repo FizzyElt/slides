@@ -8,19 +8,11 @@
   "license": "ISC",
   "type": "module",
   "scripts": {
-    "clean": "rm -rf dist && mkdir -p dist",
-    "index": "cp index.html dist/index.html",
-    "copy-assets": "for deck in ai-knowledge-breakthrough micro-frontend type-driven-development terminal-survival-guide; do mkdir -p dist/$deck/assets && cp -R assets/$deck dist/$deck/assets/; done",
-    "build": "pnpm run clean && slidev build ai-knowledge-breakthrough/ai-knowledge-breakthrough.md micro-frontend/micro-frontend.md type-driven-development/type-driven-development.md terminal-survival-guide/terminal-survival-guide.md sshhole/sshhole.md --out $PWD/dist --base ./ --router-mode hash --download=false && pnpm run copy-assets && pnpm run index",
-    "dev": "pnpm run dev:ai-knowledge-breakthrough",
-    "dev:ai-knowledge-breakthrough": "slidev ai-knowledge-breakthrough/ai-knowledge-breakthrough.md",
-    "dev:effect-guild": "slidev effect-guild/effect-guild.md",
-    "dev:micro-frontend": "slidev micro-frontend/micro-frontend.md",
-    "dev:type-driven-development": "slidev type-driven-development/type-driven-development.md",
-    "dev:terminal-survival-guide": "slidev terminal-survival-guide/terminal-survival-guide.md",
-    "dev:sshhole": "slidev sshhole/sshhole.md",
+    "clean": "rm -rf dist",
+    "dev": "node scripts/dev.ts",
+    "build": "node scripts/build.ts",
     "preview": "vite preview --outDir dist",
-    "deploy": "cf deploy"
+    "deploy": "pnpm run build && cf deploy ./dist"
   },
   "dependencies": {
     "effect": "^3.22.1"
@@ -29,6 +21,7 @@
     "@cloudflare/vite-plugin": "^2.0.3",
     "@slidev/cli": "^53.1.0",
     "@slidev/theme-seriph": "^0.25.0",
+    "@types/node": "^26.6.12",
     "cf": "^1.1.0",
     "oxfmt": "^0.52.0",
     "oxlint": "^1.78.0",

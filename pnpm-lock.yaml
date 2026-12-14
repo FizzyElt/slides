@@ -198,6 +198,9 @@ importers:
       '@slidev/theme-seriph':
         specifier: ^0.25.0
         version: 0.25.0
+      '@types/node':
+        specifier: ^26.6.12
+        version: 26.6.12
       cf:
         specifier: ^1.1.0
         version: 1.1.0(@types/node@26.6.12)

@@ -462,7 +462,7 @@ await canAccess(currentUser, resource);
 layout: image-right
 
 # the image source
-image: /assets/type-driven-development/fortress.png
+image: /images/fortress.png
 backgroundSize: cover
 ---
 

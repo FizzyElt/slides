@@ -30,7 +30,7 @@ layout: center
 
 ---
 layout: image-right
-image: /assets/terminal-survival-guide/wezterm.png
+image: /images/wezterm.png
 
 backgroundSize: contain
 ---
@@ -122,19 +122,19 @@ layout: intro
 
 ---
 layout: image
-image: /assets/terminal-survival-guide/before-setting.png
+image: /images/before-setting.png
 backgroundSize: contain
 ---
 
 ---
 layout: image
-image: /assets/terminal-survival-guide/after-setting.png
+image: /images/after-setting.png
 backgroundSize: contain
 ---
 
 ---
 layout: image-right
-image: /assets/terminal-survival-guide/terminal-explain.png
+image: /images/terminal-explain.png
 backgroundSize: contain
 --- 
 
