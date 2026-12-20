@@ -3,6 +3,7 @@ import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
 import type { Deck } from "./decks.ts";
+
 import { DIST_DIR, ROOT_DIR, discoverDecks } from "./decks.ts";
 
 function escapeHtml(text: string): string {

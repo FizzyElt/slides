@@ -100,7 +100,7 @@ let title = positionalArgs[1];
 
 if (!rawSlug) {
     if (!process.stdin.isTTY) {
-        console.error('Usage: pnpm new <slug> [title] [--draft]');
+        console.error("Usage: pnpm new <slug> [title] [--draft]");
         process.exit(1);
     }
 
